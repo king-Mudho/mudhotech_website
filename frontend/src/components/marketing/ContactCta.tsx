@@ -24,7 +24,7 @@ export function ContactCta({
 }: ContactCtaProps) {
   return (
     <section className="section-padding bg-background">
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto">
         <div className="relative overflow-hidden rounded-3xl bg-hero px-6 py-10 text-hero-foreground shadow-xl sm:px-12 sm:py-14">
           <div
             aria-hidden="true"

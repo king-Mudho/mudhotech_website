@@ -133,7 +133,7 @@ export default function WebSoftwarePage() {
         lead="Scope, timeline, and cost are settled before development starts — and the finished system is handed over with documentation and training."
       />
 
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto">
         <SectionBreak
           title="Software That Fits How You Work"
           subtitle="Built around your operations, not the other way around."

@@ -36,7 +36,7 @@ const icons: Record<string, LucideIcon> = {
 export function IndustriesServed() {
   return (
     <section className="section-padding bg-secondary/50">
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto">
         <div className="reveal">
           <SectionHeading
             eyebrow="Who We Serve"

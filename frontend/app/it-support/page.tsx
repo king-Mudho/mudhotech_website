@@ -98,7 +98,7 @@ export default function ITSupportPage() {
         </Section>
       ))}
 
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto">
         <SectionBreak title="Diagnosed Properly, Fixed Once" subtitle={commitments.freeAssessment} />
       </div>
 

@@ -309,7 +309,7 @@ export function HeroScrim({ focusY = 0.5 }: { focusY?: number }) {
       aria-hidden="true"
       className="pointer-events-none absolute inset-0"
       style={{
-        backgroundImage: `radial-gradient(ellipse 34% 30% at 50% ${focusY * 100}%, hsl(var(--background) / 0.62) 0%, hsl(var(--background) / 0.35) 60%, transparent 100%)`,
+        backgroundImage: `radial-gradient(ellipse 40% 34% at 50% ${focusY * 100}%, hsl(var(--background) / 0.82) 0%, hsl(var(--background) / 0.55) 55%, transparent 100%)`,
       }}
     />
   );

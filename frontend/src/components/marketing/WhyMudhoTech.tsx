@@ -42,7 +42,7 @@ export function WhyMudhoTech() {
     // bg-band, not bg-primary: primary turns bright blue in dark mode, which
     // took the card text down to 2.3:1. --band stays navy in both themes.
     <section className="section-padding bg-band text-band-foreground">
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto">
         <div className="reveal">
           <SectionHeading
             eyebrow="Why MudhoTech"

@@ -122,6 +122,18 @@
   h6 {
     @apply font-heading;
   }
+  /* Poppins at display sizes reads loose at its default spacing; a slight
+     negative track tightens large headings without touching body copy. */
+  h1,
+  h2 {
+    letter-spacing: -0.02em;
+  }
+  h3 {
+    letter-spacing: -0.01em;
+  }
+  ::selection {
+    background: hsl(var(--accent) / 0.2);
+  }
 
   /* Honour the OS "reduce motion" preference for CSS-driven animation.
      Animations are neutralised rather than removed so anything that relies on
@@ -158,7 +170,7 @@
   }
   /* Tighter than before (80/112px): sections read as one page, not islands. */
   .section-padding {
-    @apply py-14 md:py-20;
+    @apply py-14 md:py-20 lg:py-24;
   }
   .page-padding-top {
     @apply pt-20;

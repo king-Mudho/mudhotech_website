@@ -34,7 +34,7 @@ export default function NotFound() {
       <HeroCosmos />
       <HeroScrim />
 
-      <div className="container relative mx-auto px-4">
+      <div className="container relative mx-auto">
         <div className="mx-auto max-w-2xl text-center">
           <p className="font-heading text-6xl font-extrabold text-accent/30 md:text-7xl" aria-hidden="true">
             404

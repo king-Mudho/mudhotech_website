@@ -27,7 +27,12 @@ export function PageHero({ eyebrow, title, lead, crumbs, children }: PageHeroPro
       <HeroBackground />
       <HeroCosmos />
       <HeroScrim />
-      <div className="container relative mx-auto flex min-h-[22rem] flex-col items-center justify-center px-4 py-14 text-center md:min-h-[26rem] md:py-20">
+      {/* Fades the scene into the page so the hero doesn't end on a hard edge. */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-b from-transparent to-background"
+      />
+      <div className="container relative mx-auto flex min-h-[22rem] flex-col items-center justify-center py-14 text-center md:min-h-[26rem] md:py-20">
         {crumbs && <Breadcrumbs crumbs={crumbs} className="mb-5 flex justify-center" />}
         <span className="mb-4 inline-flex rounded-full border border-accent/25 bg-accent/10 px-3.5 py-1 font-heading text-xs font-semibold uppercase tracking-wider text-accent-strong backdrop-blur-sm">
           {eyebrow}

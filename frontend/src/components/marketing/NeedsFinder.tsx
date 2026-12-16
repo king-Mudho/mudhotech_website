@@ -55,7 +55,7 @@ const needs: { icon: LucideIcon; problem: string; service: string; href: string 
 export function NeedsFinder() {
   return (
     <section className="section-padding bg-background">
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto">
         <SectionHeading
           eyebrow="Start Here"
           title="What Do You Need Help With?"

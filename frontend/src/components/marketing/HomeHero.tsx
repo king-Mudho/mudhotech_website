@@ -64,7 +64,7 @@ export function HomeHero() {
       <HeroCosmos focusY={0.3} />
       <HeroScrim focusY={0.3} />
 
-      <div className="container relative mx-auto px-4 pb-12 md:pb-16">
+      <div className="container relative mx-auto pb-12 md:pb-16">
         {/* The centred "stage": headline over the 3D scene, tall enough for
             the globe and its orbits to read as a full background. No buttons
             here: "Get a Quote" sits in the header and WhatsApp floats on every
@@ -91,7 +91,7 @@ export function HomeHero() {
             <li key={href}>
               <Link
                 href={href}
-                className="card-interactive group flex h-full flex-col gap-4 bg-card/90 p-6 backdrop-blur-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 sm:flex-row sm:items-start"
+                className="card-interactive group flex h-full flex-col gap-4 bg-card p-6 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 sm:flex-row sm:items-start"
               >
                 <span className="icon-tile h-12 w-12">
                   <Icon className="h-6 w-6" aria-hidden="true" />

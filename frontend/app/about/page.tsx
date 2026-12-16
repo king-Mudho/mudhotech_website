@@ -80,7 +80,7 @@ export default function AboutPage() {
         </div>
       </Section>
 
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto">
         <SectionBreak
           title="Built Around Your Objectives"
           subtitle="We listen first, then recommend — never the other way around."
