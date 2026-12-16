@@ -20,7 +20,7 @@ const partners = [
 export function TrustedPartners() {
   return (
     <section className="section-padding bg-background">
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto">
         <motion.div {...fadeUp}>
           <SectionHeading
             eyebrow="Trusted By"
@@ -29,7 +29,7 @@ export function TrustedPartners() {
           />
         </motion.div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6 max-w-5xl mx-auto items-center">
+        <div className="mx-auto grid max-w-5xl grid-cols-2 items-center gap-6 sm:grid-cols-3 lg:grid-cols-6">
           {partners.map((partner, i) => (
             <motion.div
               key={partner.name}

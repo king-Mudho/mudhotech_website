@@ -37,7 +37,9 @@ export default function Home() {
       <WhyMudhoTech />
       <ProcessSteps />
       <IndustriesServed />
-      <FAQ />
+      {/* Not muted: IndustriesServed above is, and two tinted sections in a
+          row read as one block with a double-height gap in the middle. */}
+      <FAQ muted={false} />
       <ContactCta />
     </>
   );

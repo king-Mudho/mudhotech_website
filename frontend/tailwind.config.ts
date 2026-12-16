@@ -8,7 +8,12 @@ export default {
   theme: {
     container: {
       center: true,
-      padding: { DEFAULT: "1rem", sm: "1.5rem", lg: "2rem" },
+      // These gutters only apply where markup doesn't add its own px-*:
+      // every `container` used to carry `px-4`, which overrode them and left
+      // desktop content 16px from the window edge. Fluid rather than
+      // per-breakpoint: `screens` below only defines 2xl, so sm/lg padding
+      // keys would be silently ignored. 20px on phones, 48px on desktop.
+      padding: "clamp(1.25rem, 3.5vw, 3rem)",
       screens: {
         "2xl": "1440px",
       },

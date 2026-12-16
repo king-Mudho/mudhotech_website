@@ -29,7 +29,7 @@ export function ProcessSteps({
 
   return (
     <section className="section-padding bg-background">
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto">
         <div className="reveal">
           <SectionHeading eyebrow={eyebrow} title={title} lead={lead} />
         </div>

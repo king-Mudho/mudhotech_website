@@ -99,7 +99,7 @@ export default function ContactPage() {
         </div>
       </Section>
 
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto">
         <SectionBreak
           title="A Real Person Will Reply"
           subtitle="No ticket queues or call centres — you deal directly with the people doing the work."

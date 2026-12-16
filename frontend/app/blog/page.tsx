@@ -26,7 +26,7 @@ export default function BlogPage() {
         <BlogList />
       </Section>
 
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto">
         <SectionBreak
           title="Practical, Not Theoretical"
           subtitle="Written for business owners and administrators — not for other engineers."

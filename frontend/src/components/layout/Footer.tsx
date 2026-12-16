@@ -26,9 +26,15 @@ export function Footer() {
   return (
     // bg-band, not bg-foreground: foreground turns light grey in dark mode,
     // which hid the white logo and took the small print to 3.4:1.
-    <footer className="bg-band text-band-foreground">
-      <div className="container mx-auto px-4 py-16">
-        <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
+    <footer className="relative bg-band text-band-foreground">
+      {/* Hairline of the accent across the top edge separates the footer from
+          the dark CTA band that closes most pages. */}
+      <div
+        aria-hidden="true"
+        className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-hero-accent/50 to-transparent"
+      />
+      <div className="container mx-auto py-14 md:py-20">
+        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.3fr] lg:gap-12">
           <div>
             <Image
               src="/images/mudhotech-logo.png"
@@ -37,19 +43,21 @@ export function Footer() {
               height={247}
               className="mb-4 h-16 w-auto brightness-0 invert"
             />
-            <p className="text-sm leading-relaxed text-band-foreground/70">
+            <p className="max-w-xs text-sm leading-relaxed text-band-foreground/70">
               {company.tagline} A Zimbabwean registered ICT company empowering businesses through smart technology.
             </p>
           </div>
 
           <div>
-            <h2 className="mb-4 font-heading text-base font-semibold">Quick Links</h2>
-            <ul className="space-y-2">
+            <h2 className="mb-5 font-heading text-xs font-semibold uppercase tracking-[0.14em] text-band-foreground/90">
+              Quick Links
+            </h2>
+            <ul className="space-y-2.5">
               {quickLinks.map((link) => (
                 <li key={link.path + link.name}>
                   <Link
                     href={link.path}
-                    className="text-sm text-band-foreground/70 transition-colors hover:text-hero-accent"
+                    className="rounded-sm text-sm text-band-foreground/70 transition-colors hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hero-accent"
                   >
                     {link.name}
                   </Link>
@@ -59,13 +67,15 @@ export function Footer() {
           </div>
 
           <div>
-            <h2 className="mb-4 font-heading text-base font-semibold">Services</h2>
-            <ul className="space-y-2">
+            <h2 className="mb-5 font-heading text-xs font-semibold uppercase tracking-[0.14em] text-band-foreground/90">
+              Services
+            </h2>
+            <ul className="space-y-2.5">
               {services.map((s) => (
                 <li key={s.name}>
                   <Link
                     href={s.path}
-                    className="text-sm text-band-foreground/70 transition-colors hover:text-hero-accent"
+                    className="rounded-sm text-sm text-band-foreground/70 transition-colors hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hero-accent"
                   >
                     {s.name}
                   </Link>
@@ -75,7 +85,9 @@ export function Footer() {
           </div>
 
           <div>
-            <h2 className="mb-4 font-heading text-base font-semibold">Contact</h2>
+            <h2 className="mb-5 font-heading text-xs font-semibold uppercase tracking-[0.14em] text-band-foreground/90">
+              Contact
+            </h2>
             <ul className="space-y-3">
               <li className="flex items-start gap-3 text-sm text-band-foreground/70">
                 <Phone className="mt-0.5 h-4 w-4 shrink-0 text-hero-accent" />
@@ -108,7 +120,7 @@ export function Footer() {
         </div>
       </div>
       <div className="border-t border-band-foreground/10">
-        <div className="container mx-auto flex flex-col items-center justify-between gap-3 px-4 py-5 text-xs text-band-foreground/50 md:flex-row">
+        <div className="container mx-auto flex flex-col items-center justify-between gap-3 py-5 text-xs text-band-foreground/60 md:flex-row">
           <p>&copy; {new Date().getFullYear()} MudhoTech Solutions (Pvt) Ltd. All rights reserved.</p>
           <div className="flex items-center gap-4">
             <Link href="/privacy-policy" className="transition-colors hover:text-hero-accent">
@@ -121,6 +133,7 @@ export function Footer() {
               href="/admin/login"
               className="inline-flex items-center gap-1 opacity-30 transition-opacity hover:opacity-60"
               title="Admin"
+              aria-label="Admin sign-in"
             >
               <Lock className="h-3 w-3" />
             </Link>

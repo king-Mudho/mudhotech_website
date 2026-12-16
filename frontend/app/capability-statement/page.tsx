@@ -86,7 +86,7 @@ export default function CapabilityStatementPage() {
         aria-label="Sections of this statement"
         className="sticky top-18 z-30 border-b border-border bg-background/90 backdrop-blur supports-[backdrop-filter]:bg-background/75"
       >
-        <ul className="container mx-auto flex gap-1 overflow-x-auto px-4 py-2 text-sm [scrollbar-width:none]">
+        <ul className="container mx-auto flex gap-1 overflow-x-auto py-2 text-sm [scrollbar-width:none]">
           {jumpLinks.map((link) => (
             <li key={link.href} className="shrink-0">
               <a
@@ -212,7 +212,7 @@ export default function CapabilityStatementPage() {
         </div>
       </Section>
 
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto">
         <SectionBreak
           title="Ready for Formal Procurement"
           subtitle="Structured for vendor registration, RFQs, RFPs, and tender submissions."

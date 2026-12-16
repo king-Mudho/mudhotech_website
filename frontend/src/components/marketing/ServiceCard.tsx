@@ -73,50 +73,54 @@ export function ServiceCard({
           </p>
         )}
 
-        {hasMore && (
-          <details className="group/more mt-4 border-t border-border pt-3 text-sm">
-            <summary className="flex cursor-pointer list-none items-center justify-between gap-2 font-heading text-sm font-semibold text-accent [&::-webkit-details-marker]:hidden">
-              More about this service
-              <ChevronDown className="h-4 w-4 transition-transform group-open/more:rotate-180" aria-hidden="true" />
-            </summary>
-            <div className="mt-3 space-y-3 text-sm leading-relaxed text-muted-foreground">
-              {detail && <p>{detail}</p>}
-              {bestFor && (
-                <p className="flex gap-2">
-                  <Users className="mt-0.5 h-3.5 w-3.5 shrink-0 text-accent" aria-hidden="true" />
-                  <span>
-                    <span className="font-medium text-foreground/80">Best for: </span>
-                    {bestFor}
-                  </span>
-                </p>
-              )}
-              {turnaround && (
-                <p className="flex gap-2">
-                  <Clock className="mt-0.5 h-3.5 w-3.5 shrink-0 text-accent" aria-hidden="true" />
-                  <span>
-                    <span className="font-medium text-foreground/80">Turnaround: </span>
-                    {turnaround}
-                  </span>
-                </p>
-              )}
-            </div>
-          </details>
-        )}
+        {/* Footer pinned to the card's bottom, so "More about this service"
+            lines up across a row instead of following each list's length. */}
+        <div className="mt-auto">
+          {hasMore && (
+            <details className="group/more mt-4 border-t border-border pt-3 text-sm">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-2 font-heading text-sm font-semibold text-accent [&::-webkit-details-marker]:hidden">
+                More about this service
+                <ChevronDown className="h-4 w-4 transition-transform group-open/more:rotate-180" aria-hidden="true" />
+              </summary>
+              <div className="mt-3 space-y-3 text-sm leading-relaxed text-muted-foreground">
+                {detail && <p>{detail}</p>}
+                {bestFor && (
+                  <p className="flex gap-2">
+                    <Users className="mt-0.5 h-3.5 w-3.5 shrink-0 text-accent" aria-hidden="true" />
+                    <span>
+                      <span className="font-medium text-foreground/80">Best for: </span>
+                      {bestFor}
+                    </span>
+                  </p>
+                )}
+                {turnaround && (
+                  <p className="flex gap-2">
+                    <Clock className="mt-0.5 h-3.5 w-3.5 shrink-0 text-accent" aria-hidden="true" />
+                    <span>
+                      <span className="font-medium text-foreground/80">Turnaround: </span>
+                      {turnaround}
+                    </span>
+                  </p>
+                )}
+              </div>
+            </details>
+          )}
 
-        {worksWith && worksWith.length > 0 && (
-          <div className="mt-auto pt-5">
-            <p className="mb-2 font-heading text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
-              Works with
-            </p>
-            <ul className="flex flex-wrap gap-1.5">
-              {worksWith.map((tool) => (
-                <li key={tool} className="rounded-md bg-secondary px-2 py-1 text-xs font-medium text-foreground/70">
-                  {tool}
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
+          {worksWith && worksWith.length > 0 && (
+            <div className="pt-5">
+              <p className="mb-2 font-heading text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
+                Works with
+              </p>
+              <ul className="flex flex-wrap gap-1.5">
+                {worksWith.map((tool) => (
+                  <li key={tool} className="rounded-md bg-secondary px-2 py-1 text-xs font-medium text-foreground/70">
+                    {tool}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </div>
       </div>
     </article>
   );
